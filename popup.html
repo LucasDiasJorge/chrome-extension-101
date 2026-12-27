@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hello World</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <h1 id="mensagem">Hello, World!</h1>
+
+    <form id="formulario">
+      <input id="nome" type="text" placeholder="Seu nome" aria-label="Seu nome" />
+      <button type="submit">Cumprimentar</button>
+    </form>
+
+    <!-- O JavaScript precisa ficar em um arquivo separado:
+         o Chrome bloqueia scripts inline (<script>...</script>) em extensões. -->
+    <script src="popup.js"></script>
+  </body>
+</html>

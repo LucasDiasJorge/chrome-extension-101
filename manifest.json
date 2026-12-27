@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Hello World",
+  "version": "1.0.0",
+  "description": "Minha primeira extensão para o Chrome",
+  "action": {
+    "default_title": "Abrir o Hello World",
+    "default_popup": "popup.html"
+  }
+}

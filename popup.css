@@ -1,0 +1,21 @@
+/* O tamanho do popup é definido pelo tamanho do conteúdo. */
+body {
+  width: 240px;
+  padding: 8px;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  font-size: 20px;
+  overflow-wrap: anywhere;
+}
+
+input,
+button {
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 8px;
+  padding: 8px;
+  font-size: 14px;
+}
